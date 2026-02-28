@@ -1,0 +1,51 @@
+{
+    "row_count": 50000,
+    "column_count": 4,
+    "columns": [
+        {
+            "column_name": "order_id",
+            "data_type": "IntegerType()",
+            "null_count": 0,
+            "distinct_count": 50000,
+            "stats": {
+                "count": "50000",
+                "mean": "25000.5",
+                "stddev": "14433.90106658626",
+                "min": "1",
+                "max": "50000"
+            }
+        },
+        {
+            "column_name": "user_id",
+            "data_type": "IntegerType()",
+            "null_count": 0,
+            "distinct_count": 49000,
+            "stats": {
+                "count": "50000",
+                "mean": "24503.11696",
+                "stddev": "14143.838925763826",
+                "min": "1",
+                "max": "49000"
+            }
+        },
+        {
+            "column_name": "amount",
+            "data_type": "DoubleType()",
+            "null_count": 5000,
+            "distinct_count": 44019,
+            "stats": {
+                "count": "45000",
+                "mean": "4975.147182888904",
+                "stddev": "2883.842262058837",
+                "min": "10.14",
+                "max": "9999.98"
+            }
+        },
+        {
+            "column_name": "country",
+            "data_type": "StringType()",
+            "null_count": 0,
+            "distinct_count": 6
+        }
+    ]
+}
